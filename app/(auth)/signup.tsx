@@ -7,6 +7,7 @@ export default function SignUp() {
     <SafeAreaView>
       <Text>signUp</Text>
       <Link href="/(auth)/signin">Login</Link>
+      <Link href="/">go back</Link>
     </SafeAreaView>
   );
 }
