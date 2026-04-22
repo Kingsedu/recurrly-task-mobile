@@ -29,7 +29,7 @@ export default function App() {
       </Link>
       <Link
         href={{
-          pathname: "../(tabs)/subscription.tsx/[idr]",
+          pathname: "../subscriptions/[id].tsx",
           params: { id: "claude" },
         }}
         className="mt-4 rounded bg-primary text-white inline-block p-4"
