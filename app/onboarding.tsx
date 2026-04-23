@@ -9,4 +9,3 @@ export default function Onboarding() {
   );
 }
 
-const styles = StyleSheet.create({});
